@@ -1,0 +1,20 @@
+{
+  "rules": {
+    "devices": {
+      "$deviceId": {
+        ".read":  "true",
+        ".write": "true",
+        "readings": {
+          ".indexOn": ["timestamp"]
+        },
+        "alerts": {
+          ".indexOn": ["alert_timestamp"]
+        }
+      }
+    },
+    "emergency_calls": {
+      ".read":  "true",
+      ".write": "true"
+    }
+  }
+}

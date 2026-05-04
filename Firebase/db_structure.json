@@ -1,0 +1,40 @@
+{
+  "devices": {
+    "watch_001": {
+      "status": {
+        "online": true,
+        "firmware": "1.0.0",
+        "last_seen": 1714560000
+      },
+      "readings": {
+        "temperature": 36.7,
+        "heart_rate": 72,
+        "spo2": 98,
+        "accel_magnitude": 1.01,
+        "timestamp": 1714560000
+      },
+      "alerts": {
+        "type": "NONE",
+        "message": "",
+        "alert_active": false,
+        "response_received": false,
+        "emergency_called": false,
+        "fall_detected": false,
+        "alert_timestamp": 0,
+        "emergency_timestamp": 0
+      }
+    }
+  },
+  "emergency_calls": {
+    "call_001": {
+      "device_id": "watch_001",
+      "timestamp": 1714560030,
+      "location": "Patient Home",
+      "vital_signs": {
+        "heart_rate": 130,
+        "spo2": 88,
+        "temperature": 39.2
+      }
+    }
+  }
+}
